@@ -1,0 +1,353 @@
+:root {
+  --primary: #D84E55; /* Professional Red */
+  --primary-hover: #B53E44;
+  --secondary: #00ADB5; /* Soft Teal */
+  --dark: #1F2937; /* Charcoal */
+  --light-bg: #F8FAFC; /* Slate-50 */
+  --highlight: #FBBF24; /* Amber */
+  --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  --border-radius: 12px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Global Navigation (Solid & Simple) */
+.nav-standard {
+  background: white;
+  border-bottom: 2px solid rgba(0,0,0,0.04);
+  padding: 1.2rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand-red {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--primary) !important;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Red Linear Hero Banner (Vibrant but Lightweight) */
+.hero-v3 {
+  background: linear-gradient(135deg, #d84e55 0%, #ee5d64 100%);
+  padding: 6rem 0 10rem 0;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.hero-v3::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url("https://www.transparenttextures.com/patterns/cubes.png");
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+/* Professional Search Card */
+.search-card-pro {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  margin-top: -6rem;
+  position: relative;
+  z-index: 5;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.input-pro {
+  background-color: #F3F4F6 !important;
+  border: 1px solid transparent !important;
+  color: var(--dark) !important;
+  font-weight: 600 !important;
+  padding: 0.8rem 1.2rem !important;
+  border-radius: 10px !important;
+  transition: 0.2s;
+}
+
+.input-pro:focus {
+  background-color: white !important;
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 10px rgba(216, 78, 85, 0.1) !important;
+}
+
+/* Trip Result Card */
+.trip-card-pro {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid rgba(0,0,0,0.06);
+  padding: 0;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.trip-card-pro:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.card-accent-red {
+  border-left: 5px solid var(--primary);
+}
+
+/* Buttons */
+.btn-red-pro {
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+  padding: 0.8rem 2rem;
+  border-radius: 10px;
+  border: none;
+  transition: 0.2s;
+}
+
+.btn-red-pro:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+/* Status Badges */
+.badge-pro {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  text-transform: uppercase;
+}
+
+/* Typography Enhancements */
+.text-dark-pro {
+  color: var(--dark);
+  letter-spacing: -0.01em;
+}
+
+.text-muted-pro {
+  color: #6B7280;
+  font-weight: 400;
+}
+
+/* Animations */
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Sidebar & Tab Navigation */
+.sidebar-pro {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.nav-link-pro {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #6B7280;
+  margin-bottom: 0.5rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  background: transparent;
+}
+
+.nav-link-pro:hover {
+  background: #F3F4F6;
+  color: var(--dark);
+}
+
+.nav-link-pro.active {
+  background: #FEF2F2;
+  color: var(--primary);
+  box-shadow: 0 4px 12px rgba(216, 78, 85, 0.1);
+}
+
+.nav-link-pro .icon-wrapper {
+  font-size: 1.1rem;
+  opacity: 0.7;
+}
+
+.nav-link-pro.active .icon-wrapper {
+  opacity: 1;
+}
+
+/* Dashboard Layout */
+.dashboard-view-container {
+  display: flex;
+  min-height: 100vh;
+  background: #F8FAFC;
+}
+
+.main-content-area {
+  flex-grow: 1;
+  margin-left: 280px; /* Width of Sidebar */
+  padding: 2.5rem;
+  max-width: calc(100% - 280px);
+}
+
+/* Glassmorphism Cards */
+.card-premium {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: var(--card-shadow);
+  border-radius: 24px;
+}
+
+/* Typography Utility */
+.fw-black { font-weight: 900; }
+.tracking-widest { letter-spacing: 0.15em; }
+.x-small { font-size: 0.7rem; }
+
+/* Transition Utility */
+.transition-all { transition: all 0.3s ease; }
+
+/* Seat Selection Components */
+.bus-stage {
+  padding: 4rem 2rem;
+  box-shadow: inset 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.seat-premium {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 2px solid #cbd5e1;
+  background: white;
+  user-select: none;
+}
+
+.seat-premium.available:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: scale(1.1);
+}
+
+.seat-premium.booked {
+  background: #cbd5e1 !important;
+  border-color: #cbd5e1 !important;
+  color: #94a3b8 !important;
+  cursor: not-allowed;
+}
+
+.seat-premium.selected {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+  box-shadow: 0 4px 12px rgba(216, 78, 85, 0.3);
+}
+
+.aisle-gap {
+  width: 40px;
+}
+
+/* Hover Lift Effect */
+.hover-up {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hover-up:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+/* Hover Scale Effect */
+.hover-scale {
+  transition: transform 0.2s ease;
+}
+.hover-scale:hover {
+  transform: scale(1.03);
+}
+
+/* Uppercase Utility */
+.uppercase { text-transform: uppercase; }
+
+/* Spin Keyframe for loading icons */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Content Workspace (inside dashboards) */
+.content-workspace {
+  animation: slideUp 0.4s ease-out;
+}
+
+/* Icon Circle Utility */
+.icon-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1rem;
+}
+.bg-success-light { background: #d1fae5; }
+.bg-danger-light  { background: #fee2e2; }
+
+/* Professional Print Styles for E-Ticket */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .modal.show, .modal.show * {
+    visibility: visible;
+  }
+  .modal.show {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: white !important;
+  }
+  .modal-dialog {
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+  .modal-content {
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+  .btn-white, .btn-dark, .modal-backdrop {
+    display: none !important;
+  }
+  .col-md-4 {
+    background: #f1f5f9 !important; /* Lighter red for print if needed, or grayscale */
+    color: black !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .bg-danger {
+    background-color: #D84E55 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

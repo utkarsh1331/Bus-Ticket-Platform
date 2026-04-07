@@ -1,0 +1,35 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Config
+.env
+.env.*
+!.env.example
+
+# Build Artifacts
+dist/
+build/
+node_modules/
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+!seed*.py
+
+# IDE / Editor
+.vscode/
+.idea/
+.gemini/
+
+# Logs
+*.log
+*.txt
+!requirements.txt
+!README.md
